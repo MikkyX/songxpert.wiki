@@ -36,3 +36,10 @@ This is the specification for the "minimum viable product" - all features below 
 - There will be a global leaderboard tracking player performance across all songs
 - Each leaderboard will also have it's own leaderboard which is cleared when the playlists are refreshed overnight
 - The leaderboards will be sorted by points. Ties will be split by average response time (quickest first) and then percentage of correct answers
+
+### Development considerations
+
+- Consider upgrading core to Laravel 5.6
+- TDD. I will not deploy a release unless all tests are passing. I guess we're going to have to learn....
+- No jQuery - vanilla or Vue only
+- Would prefer to avoid a layout framework if possible but would accept Bootstrap or Bulma. Wanted to try building it using CSS Grid but may be too soon
